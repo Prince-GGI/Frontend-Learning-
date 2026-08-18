@@ -1,0 +1,39 @@
+.container{
+  display: flex;
+  height: 350px;
+  width: 100vw;
+  background-color: rgba(97, 55, 25, 0.835);
+  flex-direction: row ;
+  justify-content:center;
+  align-items: center;
+  flex-wrap: wrap;
+  align-content: space-around;
+  /* gap: 2px 22px; */
+}
+.box{
+  height: 50px;
+  width: 100px;
+  
+}
+#box1{
+  background-color: wheat;
+  /* flex-basis: 100px; */
+}
+#box2{
+  background-color: black;
+  color: aliceblue;
+  
+}
+#box3{
+  background-color: brown;
+  /* flex-basis: 100px; */
+}
+#box4{
+  background-color: olivedrab;
+ 
+}
+#box5{
+  background-color: burlywood;
+  /* flex-basis: 100px; */
+ 
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <fieldset>
+            <legend><h1>Food Order Form Fields</h1></legend>
+            <form >
+                <label for="name"><strong>Name:</strong></label>
+                <input type="text" name="name" id="name"> <br> <br>
+
+                <label for="selection"><strong>Item selection:</strong></label>
+                <select name="foods" id="selection">
+                    <option value="burger">Burger</option>
+                    <option value="kulcha">Kulcha</option>
+                    <option value="coca-cola">Coca Cola</option>
+                    <option value="momos">Momos</option>
+                    <option value="pizza">Pizza</option>
+                </select>
+
+                <br> <br>
+
+                <label for="quantity">
+                    <strong>Select quantity :</strong>
+                </label> <br>
+
+                
+                    <input type="number" name="quantity" id="burger"> 
+                    <label for="burger">Burger</label> <br>
+                    
+                    <input type="number" name="quantity" id="Kulcha"> 
+                    <label for="kulcha">Kulcha</label> <br>
+                    
+                    <input type="number" name="quantity" id="momos"> 
+                    <label for="momos">Momos</label> <br>
+                    
+                    <input type="number" name="quantity" id="pizza"> 
+                    <label for="pizza">Pizza</label> <br>
+                    
+                    <input type="number" name="quantity" id="coca-cola"> 
+                    <label for="coca-cola">Coca Cola</label> <br> <br>
+
+                    <label for="address"><strong>Delivery address:</strong></label>
+                    <input type="text" name="address" id="address" pattern="0-10 {10} A to z"> <br> <br>
+
+                    <label for="number"><strong>Number:</strong></label>
+                    <input type="number" name="number" id="number"> <br> <br>
+
+                    <label for="instructions"><strong>Special instructions:</strong></label>
+                    <textarea name="instructions" id="instructions" placeholder="Enter your Instructions Or valuable feedback " cols="35"></textarea> <br> <br>
+                    
+                    <input type="submit" >
+
+
+            </form>
+        </fieldset>
+                   
+    </div>
+</body>
+</html>

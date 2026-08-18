@@ -1,0 +1,113 @@
+*{
+     font-family: "Montenegrin Gothic One", serif;
+    /* font-family: 'Playfair Display', serif; */
+    margin: 0px;
+}
+header{
+  
+    height: 50px;
+}
+#selectD,#designation{
+    font-size: 13px;
+}
+
+#blog{
+    margin: 45px;
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+}
+#replacableJobs{
+    width: 220px;
+    font-weight: 800;
+    font-size: 22px;
+    display: block;
+   position: relative;
+   bottom: 10px;
+   left: 750px;
+   /* right: 750px; */
+    letter-spacing: 1px;
+}
+.india{
+    font-weight: lighter;
+    /* text-align: center; */
+    display: block;
+    font-size: 14px;
+    position: absolute;
+    top: 35px;
+    left: 825px;
+
+}
+form{
+    /* border: 2px solid black; */
+    display: inline-block;
+}
+#email{
+    margin-left: 2px;
+   font-size: 14px;
+   margin-left: 15px;
+   
+}
+#button{
+    font-size: 14px;
+    background: #000;
+    color: #fff;   
+}
+#rjobs{
+    margin: 42px;
+    font-weight: lighter;
+}
+img{
+    display: block;
+    width: 700px;
+    margin-right: 100px ;
+    float: right;
+}
+#roles{
+    font-weight: 700;
+    width: 450px;
+}
+h4{
+    font-size: 22px;
+  text-align: center;
+}
+strong{
+    display: inline-block;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    margin-left:25px;
+    font-size: 22px;
+}
+.replace{
+    
+    display: inline-block;
+    margin-left: 60px;
+    border: #000 solid 1px;
+    margin-right: 22px;
+}
+.unreplaceable{
+   margin-top: 22px;
+    display: inline-block;
+    /* height: 330px;
+    width: 350px; */
+    border: #000 solid 1px;
+    margin-bottom: 40px;
+    margin-left: 100px;
+}
+.parajobs{
+    margin: 20px;
+}
+#picAI{
+     
+    /* width: 700px; */
+    display: block;
+    height: 400px;
+    float: left;
+    position: relative;
+    top: 22px;
+    left: 150px;
+}
+.paras{
+    margin-top: 50px;
+    width: auto;
+}

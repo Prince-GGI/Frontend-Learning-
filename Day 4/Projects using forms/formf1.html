@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Booking Fields</title>
+</head>
+<body style="background-color: rgb(49, 165, 169);">
+    <header>
+        <h1 style="text-align: center;">Doctor Appointment Booking </h1>
+    </header>
+    <div>
+        <form>
+            <label for="name"><strong>Patient name:</strong></label>
+            <input type="text" name="name" id="name"> <br> <br>
+
+            <label for="age"><strong>Age:</strong></label>
+            <input type="number" name="age" id="age" max="100"> <br> <br>
+
+            <label ><strong>Gender:</strong> </label> <br>
+        
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label> <br>
+
+            <input type="radio" name="gender" id="female">
+            <label for="female">Female</label> <br>
+
+            <input type="radio" name="gender" id="others">
+            <label for="others">Others</label> <br> <br>
+
+            <label for="doctor"><strong>Doctor:</strong></label>
+            <select name="doctor" id="doctor">
+                <option value="Cardiologist">Cardiologist</option>
+                <option value="Dermatologist">Dermatologist</option>
+                <option value="Orthopedic Surgeon">Orthopedic Surgeon</option>
+                <option value="Psychiatrist">Psychiatrist</option>
+                <option value="Dentist">Dentist</option>
+            </select>
+            <br> <br>
+
+            <label for="date"><strong>Check in Date:</strong></label>
+            <input type="date" name="date" id="date"> <br> <br>
+
+            <label for="appointment"><strong>Pick the time for meeting:</strong></label>
+            <input type="time" name="appointment" id="appointment" min="09.00" max="17.00">
+            <small>Office open between 9.00am to 5.00pm</small> <br> <br>
+
+            <label for="symptoms"><strong>Symptoms:</strong></label> <br>
+            <textarea name="symptoms" id="symptoms" rows="4" cols="35" placeholder="Write symptoms of patient"></textarea> <br> <br>
+
+            <input type="submit" >
+        </form>
+    </div>
+</body>
+</html>

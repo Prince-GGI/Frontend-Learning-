@@ -1,0 +1,52 @@
+body{
+    text-align: center;
+}
+.flexbox{
+    border: 1px solid black;
+    display:inline-block;
+    height:350px;
+    width: 450px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center; /* Works on main axis.*/
+    align-content: center;
+    align-items: center; /* Works on cross axis. */
+    /* flex-wrap: wrap-reverse; */
+    
+    
+   
+    
+
+}
+#box1{
+    height: 100px;
+    width: 250px;
+    display:inline-block;
+    flex: 1 1 200px;
+    background-color: rgb(25, 232, 232);
+
+}
+#box2{
+    height: 100px;
+    width: 250px;
+    display:inline-block;
+    flex:1 1 200px;
+    background-color: rgb(243, 128, 203);
+    
+}
+#box3{
+    height: 100px;
+    width: 250px;
+    background-color: rgb(157, 132, 11);
+    flex-basis: 200px;
+    display:inline-block;
+    flex-shrink: 2;
+}
+#box4{
+    height: 100px;
+    width: 250px;
+    background-color: rgb(143, 47, 208);
+    flex-basis: 200px;
+    display:inline-block;
+    flex-grow: 2;
+}

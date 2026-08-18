@@ -1,0 +1,12 @@
+div{
+    text-align: center;
+    color: rgb(178, 33, 222);
+    height: 100px;
+    width: 100px;
+    background-image:url("/Article\ Page/Aihuman.jpg");
+    background-size: cover;
+    Position: fixed;
+    right:0px;
+    
+
+}

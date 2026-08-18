@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 style="text-align: center;">Complex Form</h1>
+    </header>
+    <div>
+        <fieldset>
+            <legend><strong>Personal Information</strong></legend>
+            <form >
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name"> <br> <br>
+
+                <label for="age">Age:</label>
+                <input type="number" name="age" id="age" max="100"> <br> <br>
+
+                <label for = "phone">Phone:</label>
+                <input type="number" name="phone" id="phone"> <br> <br>
+
+
+                <label for="date">Date:</label>
+                <input type="date" name="date" id="date"> <br> <br>
+
+                <label for="male">Male:</label>
+                <input type="radio" name="gender" id="male"> <br> <br>
+
+                <label for="female">Female:</label>
+                <input type="radio" name="gender" id="female"> <br> <br>
+                
+                <label for="prefer not to say">Prefer not to say:</label>
+                <input type="radio" name="gender" id="prefer not to say"> <br> <br>
+
+                <label for="country">Country:</label>
+                <select name="country" id="country">
+                    <option value="India">India</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Germany">Germany</option>
+                </select> <br> <br>
+
+                <fieldset>
+                    <legend><strong>Address:</strong></legend>
+                    <label for="street">Street:</label>
+                    <input type="text" name="address" id="address"> 
+
+                    <label for="city">City:</label>
+                    <input type="text" name="city" id="city">
+
+                    <label for="state">State:</label>
+                    <input type="text" name="state" id="state">
+
+                    <label for="zip code">Zip code:</label>
+                    <input type="text" name="zip code" id="zip code">
+                    <br> <br>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><strong>Other Information:</strong></legend>
+
+                        <label for="comment">Comments:</label>
+                        <textarea name="comment" id="comment" cols="35"></textarea>
+                        <br>
+                        <label for="aggrement">I agree to the terms and conditions</label>
+                        <input type="checkbox" name="aggrement" id="aggrement"> 
+                    </fieldset>
+                    
+            </fieldset>
+        </form>
+        <input type="submit" value="Submit">
+    </div>
+
+</body>
+</html>
